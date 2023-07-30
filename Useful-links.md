@@ -7,3 +7,5 @@ On this page I will post some useful links related to the Open-AI and Chat-GPT.
   * https://platform.openai.com/docs/api-reference
 * Chat
    * https://platform.openai.com/docs/api-reference/chat
+* Create chat completion
+   * https://platform.openai.com/docs/api-reference/chat/create
