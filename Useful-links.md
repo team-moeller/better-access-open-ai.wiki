@@ -11,3 +11,7 @@ On this page I will post some useful links related to the Open-AI and Chat-GPT.
   * https://platform.openai.com/docs/api-reference/chat/create
 * Pricing
   * https://openai.com/pricing
+
+# MSXML2
+* ServerXMLHTTP
+  * https://learn.microsoft.com/en-US/previous-versions/windows/desktop/ms762278(v=vs.85)
