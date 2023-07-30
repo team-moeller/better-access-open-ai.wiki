@@ -5,3 +5,5 @@ On this page I will post some useful links related to the Open-AI and Chat-GPT.
   * https://openai.com/
 * API-Reference
   * https://platform.openai.com/docs/api-reference
+* Chat
+   * https://platform.openai.com/docs/api-reference/chat
