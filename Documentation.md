@@ -31,3 +31,21 @@ myOpenAI.API_Key = "{placeholder for your personal api key}"
 
 ### Related to:
 --
+
+## CreateCompletion
+
+### Description:
+Calling this method sends the prompt to the webservice and ask for completion.
+
+
+### Parameter:
+- Success (Out): indicates whether the request was successful
+- Completion (Out): Result of the request
+
+### Sample code:
+```vba
+myOpenAI.CreateCompletion fSuccess, strCompletion
+```
+
+### Related to:
+-- 
